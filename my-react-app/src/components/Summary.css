@@ -1,0 +1,38 @@
+.summary-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+/* common card style */
+.card {
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  min-width: 150px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* colors */
+.total {
+  background: #3498db;
+}
+
+.paid {
+  background: #2ecc71;
+}
+
+.pending {
+  background: #f1c40f;
+  color: black;
+}
+
+.violation {
+  background: #e74c3c;
+}
+
+.revenue {
+  background: #9b59b6;
+}
